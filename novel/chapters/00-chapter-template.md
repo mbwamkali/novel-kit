@@ -1,4 +1,5 @@
 # NN. {{Chapter Title}}
+<!-- view: {{VIEW_CODE}} -->
 
 {{Chapter text. Open on the previous chapter's closing image or held breath, per the map.}}
 

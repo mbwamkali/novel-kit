@@ -70,6 +70,8 @@ The full guide lives in `bible/style-and-voice.md`. Only decided points are summ
 
 *Dated record of story decisions and the reasoning behind them. Newest entry wins. Each entry says what it supersedes or which Open Question it resolves.*
 
+*Older entries move to `bible/decision-log-archive.md` once this log gets long. The live log still wins.*
+
 > Entry shape:
 > - **{{YYYY-MM-DD}}: {{Short title}}.** {{The decision, in plain words, with the reason.}} *({{Resolves Open Question N}} / {{Supersedes the YYYY-MM-DD entry "..."}})* {{Source: author's words / author approved Claude's proposal.}}
 >

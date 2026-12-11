@@ -1,0 +1,13 @@
+{
+  "_how_to_fill": "Copy rules from bible/glossary.md ('Words to avoid' and the 'Name rules' column) and the writer's brief 'Never' list. Words match whole-word and ignore case unless case_sensitive is true. Views are the codes from novel/design-doc.md. Delete the example rules.",
+  "chapters_glob": "novel/chapters/[0-9]*.md",
+  "notes_start": ["**Inventions:**", "**Questions:**"],
+  "forbidden": [
+    {"word": "EXAMPLE-SECRET-WORD", "why": "gives away the background secret", "allowed_in_files": []}
+  ],
+  "restricted_names": [
+    {"name": "EXAMPLE-NAME", "only_in_views": ["P"], "also_allowed_in_files": ["epilogue"], "why": "this name belongs to one viewpoint's chapters"}
+  ],
+  "require_view_marker": true,
+  "require_notes": true
+}

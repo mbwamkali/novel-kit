@@ -2,7 +2,7 @@
 
 This repo holds one novel by {{AUTHOR}}. {{AUTHOR}} is the author; every creative decision is theirs. Claude drafts, edits, checks consistency, and keeps the records.
 
-Read first: `bible/story-bible.md` (the **Decision Log** wins over anything older), `bible/glossary.md`, `bible/style-and-voice.md`, and `process/playbook.md`.
+Read first: `bible/story-bible.md` (the **Decision Log** wins over anything older), `bible/glossary.md`, `bible/style-and-voice.md`, `tracking/story-so-far.md`, and `process/playbook.md`.
 
 - **Plan before changing anything,** with clear steps, unless told to go ahead. An answer to a question you asked, or "add it" / "yes", is the go-ahead.
 - **Flag every invention** (anything not in the pitch, bible, or the author's words) so the author can keep or cut it.

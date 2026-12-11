@@ -28,9 +28,12 @@ You are writing a first draft of a novel from a finished outline. Follow the out
 - Include the placed scenes listed for it.
 - Length: about {{1,600 to 1,900}} words (the whole book should land near {{95,000}}).
 - One file per chapter: `novel/chapters/NN-short-title.md`, starting with `# NN. Title`. Use `00-chapter-template.md`.
+- Put `<!-- view: CODE -->` under the title so the continuity checker knows the viewpoint.
 - End each file with "Inventions:" (a short list) and "Questions:" (anything the outline didn't settle).
+- After each chapter, update `tracking/story-so-far.md`, add any new setups to `tracking/setups-and-payoffs.md`, and record what characters learn in `tracking/who-knows-what.md`.
+- Before acting on a reveal, check `tracking/who-knows-what.md` (especially the "Never learns" table).
 
 ## Check your work as you go
 - Before each chapter, re-read the end of the previous chapter and the chapter map rows on either side, so the chapters flow: closing image into opening, no repeated beats, time and ages consistent.
-- After every few chapters, stop and review the ones just written against this brief: the voice, the name rules, the tone, the themes and mirrors in the map, and the "Never" list. Fix drift before moving on, and note what you fixed in `novel/draft-notes.md`.
+- After every few chapters, run `python3 tools/continuity_check.py` and fix every error, then stop and review the ones just written against this brief: the voice, the name rules, the tone, the themes and mirrors in the map, and the "Never" list. Fix drift before moving on, and note what you fixed in `novel/draft-notes.md`.
 - It's a draft. Progress over perfection: don't stall on polish.

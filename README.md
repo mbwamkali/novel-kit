@@ -15,7 +15,7 @@ A blank starting point for writing a novel with Claude. It holds the **structure
 7. **Outline.** Build `bible/outline.md` in tiers (Core, Novella, Novel), so the same outline can grow from a short story into a book.
 8. **Short story first (optional but useful).** Draft the Core beats as a short story in `drafts/short-story/`. It tests the voice and the ending cheaply.
 9. **Design the novel.** Fill `novel/design-doc.md`: narrator, viewpoints, chapter map, approved passages.
-10. **Draft.** Fill `novel/writers-brief.md`, then draft chapters with `novel/chapters/00-chapter-template.md`. Every chapter ends with **Inventions** and **Questions**. Review notes go in `novel/draft-notes.md`.
+10. **Draft.** Fill `novel/writers-brief.md`, then draft chapters with `novel/chapters/00-chapter-template.md`. Every chapter ends with **Inventions** and **Questions**. Review notes go in `novel/draft-notes.md`. Keep `tracking/` current as chapters land, and run `python3 tools/continuity_check.py` after each act.
 11. **Review, edition, audio, cover.** See `process/playbook.md` (phases and rules) and `process/production.md` (reading edition, audiobook, cover art, sharing copies).
 
 ## What's here
@@ -27,13 +27,18 @@ A blank starting point for writing a novel with Claude. It holds the **structure
 | `memory/` | Starter project memory: index plus your working preferences |
 | `bible/raw-pitch.md` | Your original pitch, verbatim, never edited |
 | `bible/story-bible.md` | Story bible with the dated **Decision Log** (newest entry wins) |
+| `bible/decision-log-archive.md` | Older Decision Log entries, moved out once the live log gets long |
 | `bible/glossary.md` | The dictionary: names, places, terms, name rules, pronunciation |
 | `bible/outline.md` | Tiered beat outline (Core / Novella / Novel) |
 | `bible/style-and-voice.md` | Style and tone guide, your standing preferences plus per-book blanks |
 | `novel/design-doc.md` | Novel design: narrator, viewpoints, chapter map, approved passages |
 | `novel/writers-brief.md` | Brief a drafting agent follows chapter by chapter |
 | `novel/draft-notes.md` | Running review log while drafting |
-| `novel/chapters/00-chapter-template.md` | Chapter file shape |
+| `novel/chapters/00-chapter-template.md` | Chapter file shape (with a view marker for the checker) |
+| `tracking/setups-and-payoffs.md` | Every planted promise and where it pays off |
+| `tracking/who-knows-what.md` | What each character (and the reader) knows, by chapter |
+| `tracking/story-so-far.md` | One line per chapter, for fast orientation |
+| `tools/continuity_check.py` | Scans chapters for banned words, names in the wrong viewpoint, and leftover blanks |
 | `drafts/short-story/` | Short story working draft and clean shareable version |
 | `audio/PENDING-REVOICE.md` | Edits waiting for re-narration |
 | `process/playbook.md` | The whole process, phase by phase, with the rules learned along the way |

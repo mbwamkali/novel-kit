@@ -24,6 +24,7 @@ The process, phase by phase, with what each phase produces and the rules learned
 - Every gap becomes a numbered **Open Question** about meaning, not wording. The author answers; answers become Decision Log entries; questions are marked Resolved.
 - Start `bible/glossary.md` and `bible/style-and-voice.md` (audience, tone, point of view).
 - Keep a **background only** section for secrets the reader never learns. Ground them anyway (the author cares about logic that holds up even off the page).
+- When the Decision Log gets long, move the oldest settled entries to `bible/decision-log-archive.md`.
 - Optional: a separate **Things to Explore** list for research (e.g. "how long could this machine run?").
 
 ## Phase 3: Outline in tiers
@@ -43,12 +44,14 @@ The process, phase by phase, with what each phase produces and the rules learned
 ## Phase 6: First draft
 - Fill `novel/writers-brief.md`. A drafting agent writes one file per chapter from the template.
 - Every chapter ends with **Inventions** and **Questions**.
+- Keep `tracking/` current: story so far, setups and payoffs, who knows what.
+- Fill `tools/continuity-rules.json` from the glossary and the brief's Never list; run `python3 tools/continuity_check.py` after every act.
 - Review every act against the brief; log fixes in `novel/draft-notes.md`.
 - "Progress over polish": get the whole draft down before the author reviews.
 
 ## Phase 7: Review passes
 Run each as **observations only** (nothing changed until the author picks):
-- **Continuity and numbers:** ages, years, counts, distances. These were the most common slips.
+- **Continuity and numbers:** ages, years, counts, distances. Run the checker, and review open rows in `tracking/setups-and-payoffs.md`. These were the most common slips.
 - **Copy-edit:** mechanical issues plus a table of style picks for the author (record picks in `style-and-voice.md` Part 3). Don't normalize approved passages.
 - **Character depth:** does each major character want, fear, choose and change?
 - **Audience and tone:** does it fit the readers named in Part 2 of the style guide?
